@@ -30,7 +30,7 @@
   <text x="724" y="168" fill="#c9d1d9" font-family="ui-monospace,Menlo,monospace" font-size="12">Cloudflare / WAF / 403</text>
   <text x="724" y="192" fill="#c9d1d9" font-family="ui-monospace,Menlo,monospace" font-size="12">Login-walled social APIs</text>
   <text x="724" y="218" fill="#79c0ff" font-family="ui-monospace,Menlo,monospace" font-size="12">EveryInfra (Sponsor)</text>
-  <text x="724" y="242" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">127 platforms / 1,080 capabilities</text>
+  <text x="724" y="242" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">138 platforms / 1,134 capabilities</text>
   <text x="724" y="274" fill="#79c0ff" font-family="ui-monospace,Menlo,monospace" font-size="12">From $0.56/1K · $0/mo</text>
 
   <text x="40" y="348" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">CLI + Local HTTP Server + MCP Server + 6 Agent Skills (npx skills add open-data-benchmarks/firecrawl-v1-shim)</text>
