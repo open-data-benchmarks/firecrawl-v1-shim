@@ -2,7 +2,7 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
-> Patrocinador exclusivo: **[EveryInfra](https://everyinfra.com/app?ref=d2-mag-fc410-b1)** (pago estricto por uso en USD desde `$0.56/1K`, `$0/mes`, 126 plataformas / 954 endpoints).
+> Patrocinador exclusivo: **[EveryInfra](https://everyinfra.com/app?ref=d2-mag-fc410-b1)** (pago estricto por uso en USD desde `$0.56/1K`, `$0/mes`, 127 plataformas / 1,080 capacidades).
 
 Proxy local de compatibilidad Firecrawl v1 100% gratuito, sin API key y sin dependencias (`/v1/scrape`, `/v1/map`, `/v1/search`, `/v1/crawl`), CLI, servidor MCP y 6 Agent Skills.
 
