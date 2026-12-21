@@ -17,7 +17,7 @@
   <rect x="364" y="108" width="265" height="190" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
   <text x="384" y="138" fill="#3fb950" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="700">firecrawl-v1-shim (Local)</text>
   <text x="384" y="166" fill="#f0f6fc" font-family="ui-monospace,Menlo,monospace" font-size="12">FIRECRAWL_API_URL=127.0.0.1:3002</text>
-  <text x="384" y="196" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">• HTML -&gt; clean Markdown (-80%+ tok)</text>
+  <text x="384" y="196" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">• HTML -&gt; Markdown (-80%+ tok)</text>
   <text x="384" y="220" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">• /sitemap.xml + link discovery</text>
   <text x="384" y="244" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">• Bounded BFS /v1/crawl job API</text>
   <text x="384" y="274" fill="#3fb950" font-family="ui-monospace,Menlo,monospace" font-size="12">100% Free · Zero Key · MIT</text>
