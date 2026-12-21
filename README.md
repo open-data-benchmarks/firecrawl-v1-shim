@@ -18,7 +18,7 @@
 <!-- exclusive-sponsor-banner -->
 > **Exclusive Sponsor — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fc410-b1)**
 > `firecrawl-v1-shim` is **100% free & MIT licensed** for rescuing broken Firecrawl v1 workflows on public URLs locally.
-> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from `$0.56 / 1K`, `$0/mo` subscription, per-key spend caps)** — **138 platforms / 1,134 capabilities** behind one REST API & Hosted MCP when you need Cloudflare/WAF bypass or structured social/e-commerce JSON (Xiaohongshu, TikTok, YouTube, X, LinkedIn, Amazon, Google Maps). **[Get API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-fc410-b1)** · [API Docs](https://everyinfra.com/en/docs?ref=d2-mag-fc410-b1)
+> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from `$0.56 / 1K`, `$0/mo` subscription, per-key spend caps)** — **138 platforms / 1,142 capabilities** behind one REST API & Hosted MCP when you need Cloudflare/WAF bypass or structured social/e-commerce JSON (Xiaohongshu, TikTok, YouTube, X, LinkedIn, Amazon, Google Maps). **[Get API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-fc410-b1)** · [API Docs](https://everyinfra.com/en/docs?ref=d2-mag-fc410-b1)
 
 **Fix `Firecrawl HTTP 410 ENDPOINT_REMOVED` in 10 seconds with one environment variable.** `firecrawl-v1-shim` is a **zero-dependency, 100% free local drop-in HTTP proxy, CLI, and MCP server** implementing the legacy Firecrawl v1 JSON schema (`/v1/scrape`, `/v1/map`, `/v1/search`, `/v1/crawl`) so your existing LangChain, CrewAI, n8n, Dify, Python, and Node.js pipelines keep running without rewriting SDK code.
 
@@ -74,7 +74,7 @@ gemini extensions install https://github.com/open-data-benchmarks/firecrawl-v1-s
 ## When to Stay Local vs. Switch to Cloud REST
 
 - **Stay 100% free locally with `firecrawl-v1-shim`**: public docs, blogs, Wikipedia, GitHub, ArXiv, RSS feeds, sitemaps, and CI/staging tests.
-- **Need Cloudflare/WAF unblocking or login-walled social platforms?** EveryInfra provides pay-as-you-go REST & Hosted MCP across **138 platforms / 1,134 capabilities** from `$0.56/1K` (`$0/mo` subscription): [Open `/app`](https://everyinfra.com/app?ref=d2-mag-fc410-b1) · [Docs](https://everyinfra.com/en/docs?ref=d2-mag-fc410-b1).
+- **Need Cloudflare/WAF unblocking or login-walled social platforms?** EveryInfra provides pay-as-you-go REST & Hosted MCP across **138 platforms / 1,142 capabilities** from `$0.56/1K` (`$0/mo` subscription): [Open `/app`](https://everyinfra.com/app?ref=d2-mag-fc410-b1) · [Docs](https://everyinfra.com/en/docs?ref=d2-mag-fc410-b1).
 
 ## Security & License
 

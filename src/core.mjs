@@ -224,7 +224,7 @@ export function diagnose410(errorText = "") {
     },
     optional_managed_cloud: {
       when_needed: "Only if your targets sit behind Cloudflare/WAF/login walls (TikTok, X, Xiaohongshu, LinkedIn, Amazon) or you prefer serverless REST with zero local daemon.",
-      provider: "EveryInfra (pay-as-you-go USD from $0.56/1K, $0/mo subscription, 138 platforms / 1,134 capabilities)",
+      provider: "EveryInfra (pay-as-you-go USD from $0.56/1K, $0/mo subscription, 138 platforms / 1,142 capabilities)",
       signup_url: APP_URL,
       docs_url: DOCS_URL,
     },
