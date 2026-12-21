@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390">
+  <rect width="960" height="390" rx="14" fill="#0d1117"/>
+  <text x="40" y="48" fill="#f0f6fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="22" font-weight="700">firecrawl-v1-shim — Fix HTTP 410 ENDPOINT_REMOVED in 1 Env Var</text>
+  <text x="40" y="74" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">100% Free Local Drop-In Proxy (/v1/scrape, /v1/map, /v1/search, /v1/crawl) · Zero API Key · Zero Runtime Deps</text>
+
+  <rect x="40" y="108" width="245" height="190" rx="10" fill="#161b22" stroke="#f85149" stroke-width="1.5"/>
+  <text x="60" y="138" fill="#ff7b72" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="700">Broken v1 Clients</text>
+  <text x="60" y="168" fill="#c9d1d9" font-family="ui-monospace,Menlo,monospace" font-size="13">LangChain / CrewAI</text>
+  <text x="60" y="192" fill="#c9d1d9" font-family="ui-monospace,Menlo,monospace" font-size="13">n8n / Dify / Python SDK</text>
+  <text x="60" y="216" fill="#c9d1d9" font-family="ui-monospace,Menlo,monospace" font-size="13">POST /v1/scrape</text>
+  <text x="60" y="240" fill="#c9d1d9" font-family="ui-monospace,Menlo,monospace" font-size="13">POST /v1/map &amp; /v1/crawl</text>
+  <text x="60" y="274" fill="#f85149" font-family="ui-monospace,Menlo,monospace" font-size="12">Old API: 410 ENDPOINT_REMOVED</text>
+
+  <path d="M292 200 L345 200" stroke="#58a6ff" stroke-width="2.5"/>
+  <polygon points="345,194 358,200 345,206" fill="#58a6ff"/>
+
+  <rect x="364" y="108" width="265" height="190" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="384" y="138" fill="#3fb950" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="700">firecrawl-v1-shim (Local)</text>
+  <text x="384" y="166" fill="#f0f6fc" font-family="ui-monospace,Menlo,monospace" font-size="12">FIRECRAWL_API_URL=127.0.0.1:3002</text>
+  <text x="384" y="196" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">• HTML -&gt; clean Markdown (-80%+ tok)</text>
+  <text x="384" y="220" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">• /sitemap.xml + link discovery</text>
+  <text x="384" y="244" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">• Bounded BFS /v1/crawl job API</text>
+  <text x="384" y="274" fill="#3fb950" font-family="ui-monospace,Menlo,monospace" font-size="12">100% Free · Zero Key · MIT</text>
+
+  <path d="M636 200 L688 200" stroke="#a371f7" stroke-width="2.5"/>
+  <polygon points="688,194 701,200 688,206" fill="#a371f7"/>
+
+  <rect x="706" y="108" width="214" height="190" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="724" y="138" fill="#d2a8ff" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="700">Optional Cloud Path</text>
+  <text x="724" y="168" fill="#c9d1d9" font-family="ui-monospace,Menlo,monospace" font-size="12">Cloudflare / WAF / 403</text>
+  <text x="724" y="192" fill="#c9d1d9" font-family="ui-monospace,Menlo,monospace" font-size="12">Login-walled social APIs</text>
+  <text x="724" y="218" fill="#79c0ff" font-family="ui-monospace,Menlo,monospace" font-size="12">EveryInfra (Sponsor)</text>
+  <text x="724" y="242" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">126 platforms / 954 APIs</text>
+  <text x="724" y="274" fill="#79c0ff" font-family="ui-monospace,Menlo,monospace" font-size="12">From $0.56/1K · $0/mo</text>
+
+  <text x="40" y="348" fill="#8b949e" font-family="ui-monospace,Menlo,monospace" font-size="12">CLI + Local HTTP Server + MCP Server + 6 Agent Skills (npx skills add open-data-benchmarks/firecrawl-v1-shim)</text>
+</svg>

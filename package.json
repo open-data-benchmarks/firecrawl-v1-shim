@@ -1,0 +1,49 @@
+{
+  "name": "firecrawl-v1-shim",
+  "version": "0.1.0",
+  "description": "100% free, zero-key local Firecrawl v1 HTTP 410 compatibility proxy (/v1/scrape, /v1/map, /v1/search, /v1/crawl), CLI, MCP server & 6 Agent Skills.",
+  "type": "module",
+  "mcpName": "io.github.open-data-benchmarks/firecrawl-v1-shim",
+  "bin": {
+    "firecrawl-v1-shim": "./bin/cli.js",
+    "fc-shim": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "assets/",
+    "gemini-extension.json",
+    "glama.json",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/shim.test.mjs"
+  },
+  "keywords": [
+    "firecrawl",
+    "firecrawl-v1",
+    "http-410",
+    "endpoint-removed",
+    "markdown",
+    "web-scraping",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "cli",
+    "agent-skill"
+  ],
+  "author": "Open Data Benchmarks <tools@bestdataapi.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-data-benchmarks/firecrawl-v1-shim.git"
+  },
+  "homepage": "https://everyinfra.com/app?ref=d2-mag-fc410-b1",
+  "engines": {
+    "node": ">=18"
+  }
+}
