@@ -24,7 +24,7 @@ fc-shim = "firecrawl_v1_shim.cli:main"
 [project.urls]
 Homepage = "https://everyinfra.com/app?ref=d2-mag-fc410-b1"
 Repository = "https://github.com/open-data-benchmarks/firecrawl-v1-shim"
-Documentation = "https://everyinfra.com/en/docs?ref=d2-mag-fc410-b1"
+Documentation = "https://everyinfra.com/app?ref=d2-mag-fc410-b1"
 
 [tool.setuptools.packages.find]
 include = ["firecrawl_v1_shim*"]
