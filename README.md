@@ -1,4 +1,6 @@
 <p align="center">
+
+> **Instant No-Signup Key (`$10` USD):** **[`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-fcshim-b1)** (shown right after payment, zero signup; agents read [`auth.md`](https://everyinfra.com/auth.md)) · **156 platforms / 1,595 endpoints + 17 AI search tools** (`$0/mo`, `422` & empty sync results `$0`).
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/firecrawl-v1-shim/main/assets/banner-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/firecrawl-v1-shim/main/assets/banner-light.png" />
