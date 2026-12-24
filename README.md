@@ -72,7 +72,7 @@ gemini extensions install https://github.com/open-data-benchmarks/firecrawl-v1-s
 ## When to Stay Local vs. Switch to Cloud REST
 
 - **Stay 100% free locally with `firecrawl-v1-shim`**: public docs, blogs, Wikipedia, GitHub, ArXiv, RSS feeds, sitemaps, and CI/staging tests.
-- **Need Cloudflare/WAF unblocking or login-walled social platforms?** EveryInfra provides pay-as-you-go REST & Hosted MCP across **138 platforms / 1,142 capabilities** from `$0.56/1K` (`$0/mo` subscription): [Open `/app`](https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en).
+- **Need Cloudflare/WAF unblocking or login-walled social platforms?** EveryInfra provides pay-as-you-go REST & Hosted MCP across **160 platforms / 1,713 capabilities** from `$0.56/1K` (`$0/mo` subscription): [Open `/app`](https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en).
 
 ## Security & License
 
