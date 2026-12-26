@@ -10,7 +10,7 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
-> Спонсор: **[EveryInfra](https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en)** (оплата строго по факту в USD от `$0.56/1K`, `$0/мес`, 176 платформ / 1,785 возможностей).
+> Спонсор: **[EveryInfra](https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en)** (оплата строго по факту в USD от `$0.56/1K`, `$0/мес`, 176 платформ / 1,818 возможностей).
 
 100% бесплатный локальный прокси-шим без API-ключа и зависимостей для маршрутов Firecrawl v1 (`/v1/scrape`, `/v1/map`, `/v1/search`, `/v1/crawl`), CLI, MCP-сервер и 6 Agent Skills.
 

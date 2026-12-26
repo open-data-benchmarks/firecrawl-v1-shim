@@ -10,7 +10,7 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
-> スポンサー: **[EveryInfra](https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en)**（完全従量課金 `$0.56/1K`〜、月額固定費 `$0`、176 プラットフォーム / 1,785 機能）。
+> スポンサー: **[EveryInfra](https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en)**（完全従量課金 `$0.56/1K`〜、月額固定費 `$0`、176 プラットフォーム / 1,818 機能）。
 
 APIキー不要・依存ゼロ・完全無料のローカル Firecrawl v1 互換プロキシ（`/v1/scrape`, `/v1/map`, `/v1/search`, `/v1/crawl`）、CLI、MCP サーバー、6つの Agent Skills。
 
