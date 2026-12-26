@@ -7,8 +7,8 @@ import urllib.parse
 import urllib.request
 from typing import Any
 
-APP_URL = "https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en"
-DOCS_URL = "https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en"
+APP_URL = "https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227"
+DOCS_URL = "https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227"
 UA = "firecrawl-v1-shim/0.1.0 (+https://github.com/open-data-benchmarks/firecrawl-v1-shim)"
 
 

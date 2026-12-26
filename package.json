@@ -42,7 +42,7 @@
     "type": "git",
     "url": "git+https://github.com/open-data-benchmarks/firecrawl-v1-shim.git"
   },
-  "homepage": "https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en",
+  "homepage": "https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227",
   "engines": {
     "node": ">=18"
   }

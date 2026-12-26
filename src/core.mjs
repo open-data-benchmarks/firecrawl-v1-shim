@@ -1,5 +1,5 @@
-const APP_URL = "https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en";
-const DOCS_URL = "https://everyinfra.com/app?ref=d2-mag-fc410-b1&ui_locales=en";
+const APP_URL = "https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227";
+const DOCS_URL = "https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227";
 const UA = "firecrawl-v1-shim/0.1.0 (+https://github.com/open-data-benchmarks/firecrawl-v1-shim)";
 
 export function estimateTokens(text) {
@@ -224,7 +224,7 @@ export function diagnose410(errorText = "") {
     },
     optional_managed_cloud: {
       when_needed: "Only if your targets sit behind Cloudflare/WAF/login walls (TikTok, X, Xiaohongshu, LinkedIn, Amazon) or you prefer serverless REST with zero local daemon.",
-      provider: "EveryInfra (pay-as-you-go USD from $0.56/1K, $0/mo subscription, 176 platforms / 1,818 data capabilities)",
+      provider: "EveryInfra (pay-as-you-go USD from $0.56/1K, $0/mo subscription, 176 platforms / 1,820 data capabilities)",
       signup_url: APP_URL,
       docs_url: DOCS_URL,
     },
