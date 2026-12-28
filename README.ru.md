@@ -10,7 +10,7 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
-> Спонсор: **[EveryInfra](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227)** (оплата строго по факту в USD от `$0.56/1K`, `$0/мес`, 178 платформ / 1,830 возможностей).
+> Спонсор: **[EveryInfra](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227)** (оплата строго по факту в USD от `$0.56/1K`, `$0/мес`, 182 платформ / 1,842 возможностей).
 
 100% бесплатный локальный прокси-шим без API-ключа и зависимостей для маршрутов Firecrawl v1 (`/v1/scrape`, `/v1/map`, `/v1/search`, `/v1/crawl`), CLI, MCP-сервер и 6 Agent Skills.
 
