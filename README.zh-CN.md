@@ -10,7 +10,7 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
-> 独家赞助 **[EveryInfra](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227)**（严格按量美元计费 `$0.56/1K` 起、`$0/月` 订阅，176 平台 / 1,826 能力，按 Key 设消费上限）。
+> 独家赞助 **[EveryInfra](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227)**（严格按量美元计费 `$0.56/1K` 起、`$0/月` 订阅，178 平台 / 1,830 能力，按 Key 设消费上限）。
 
 100% 免费零 API Key、零依赖的本地 Firecrawl v1 兼容代理（`/v1/scrape`、`/v1/map`、`/v1/search`、`/v1/crawl`）、CLI、MCP 服务器与 6 项 Agent Skills。
 
