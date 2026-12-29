@@ -16,4 +16,4 @@ uvx firecrawl-v1-shim scrape https://example.com --json
 uvx firecrawl-v1-shim map https://example.com --limit 50
 ```
 
-> Public URLs run 100% free locally with zero API key. For anti-bot / Cloudflare / login-walled platforms (182 platforms / 1,842 data capabilities, from `$0.56/1K`, `$0/mo` subscription), see [EveryInfra](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227).
+> Public URLs run 100% free locally with zero API key. For anti-bot / Cloudflare / login-walled platforms (183 platforms / 1,872 data capabilities, from `$0.56/1K`, `$0/mo` subscription), see [EveryInfra](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227).
