@@ -1,6 +1,6 @@
 {
   "name": "firecrawl-v1-shim",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "100% free zero-key Firecrawl v1 HTTP 410 compatibility proxy, CLI & MCP server for /v1/scrape, /v1/map, /v1/search & /v1/crawl.",
   "contextFileName": "skills/firecrawl-v1-shim/SKILL.md",
   "mcpServers": {
