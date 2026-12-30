@@ -3,7 +3,7 @@
 [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start-fix-http-410-in-10-seconds) [![Zero API Key](https://img.shields.io/badge/API_Key-Not_Required-2EA043.svg)](#supported-v1-routes) [![CI](https://github.com/open-data-benchmarks/firecrawl-v1-shim/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/firecrawl-v1-shim/actions/workflows/ci.yml) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `Firecrawl v1 HTTP 410 ENDPOINT_REMOVED (/v1/scrape, /v1/extract)` → **Keep v1 endpoints alive locally in 10s, or call cloud structured JSON (`183` platforms / `1,872` capabilities + `17` AI search tools, USD from `$0.56/1K`)**.
+**Pain → Fix:** `Firecrawl v1 HTTP 410 ENDPOINT_REMOVED (/v1/scrape, /v1/extract)` → **Keep v1 endpoints alive locally in 10s, or call cloud structured JSON (`183` platforms / `1,873` capabilities + `17` AI search tools, USD from `$0.56/1K`)**.
 
 ```bash
 npx -y github:open-data-benchmarks/firecrawl-v1-shim --port 3002
@@ -72,7 +72,7 @@ gemini extensions install https://github.com/open-data-benchmarks/firecrawl-v1-s
 ## When to Stay Local vs. Switch to Cloud REST
 
 - **Stay 100% free locally with `firecrawl-v1-shim`**: public docs, blogs, Wikipedia, GitHub, ArXiv, RSS feeds, sitemaps, and CI/staging tests.
-- **Need Cloudflare/WAF unblocking or login-walled social platforms?** EveryInfra provides pay-as-you-go REST & Hosted MCP across **183 platforms / 1,872 data capabilities** from `$0.56/1K` (`$0/mo` subscription): [Open `/app`](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227).
+- **Need Cloudflare/WAF unblocking or login-walled social platforms?** EveryInfra provides pay-as-you-go REST & Hosted MCP across **183 platforms / 1,873 data capabilities** from `$0.56/1K` (`$0/mo` subscription): [Open `/app`](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227).
 
 ## Security & License
 
@@ -81,7 +81,7 @@ See [SECURITY.md](./SECURITY.md). Licensed under [MIT](./LICENSE).
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**183 platforms / 1,872 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227)):
+Verified against EveryInfra's live catalog (**183 platforms / 1,873 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-fcshim-docs-1227)):
 
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-fcshim-g1-b1)
 - [Crawlee Python 403 & Proxy Session Rotation Alternative](https://everyinfra.com/en/blog/crawlee-python-403-proxy-session-alternative?ref=d2-fcshim-g1-b1)

@@ -73,7 +73,7 @@ export function startMcpServer() {
         jsonrpc: "2.0",
         id,
         result: {
-          protocolVersion: "2024-11-05",
+          protocolVersion: "2025-11-25",
           capabilities: { tools: {} },
           serverInfo: { name: "firecrawl-v1-shim", version: "0.1.0" },
         },
